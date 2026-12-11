@@ -197,13 +197,3 @@ Full write-up: **[docs/REPORT.md](docs/REPORT.md)**.
 | ![](docs/screenshots/09_analytics.png) | ![](docs/screenshots/10_sql_lab.png) |
 
 ---
-
-## Team
-
-| Member | Role |
-|---|---|
-| Narendra Babu K C | Database design, SQL analysis, web app |
-| *(add name)* | *(role)* |
-| *(add name)* | *(role)* |
-
-Alliance University, B.Tech CSE · AMCAT Winter Training 2026
